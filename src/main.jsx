@@ -1,6 +1,7 @@
 import React from 'react'
 import ReactDOM from 'react-dom/client'
-import { HashRouter } from 'react-router-dom'
+import { BrowserRouter } from 'react-router-dom'
+import { isGreekPath } from './seoMeta'
 
 import App from './components/App'
 import './index.css'
@@ -12,7 +13,7 @@ import { I18nextProvider } from 'react-i18next'
 
 i18next.init({
   interpolation: { escapeValue: true },
-  lng: 'en',
+  lng: isGreekPath(window.location.pathname) ? 'gr' : 'en',
   resources: {
     en: {
       global: global_en
@@ -25,10 +26,10 @@ i18next.init({
 
 ReactDOM.createRoot(document.getElementById('root')).render(
   <React.StrictMode>
-    <HashRouter>
+    <BrowserRouter>
       <I18nextProvider i18n={i18next}>
         <App />
       </I18nextProvider>
-    </HashRouter>
+    </BrowserRouter>
   </React.StrictMode>,
 )

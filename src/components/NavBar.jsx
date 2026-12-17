@@ -1,24 +1,29 @@
 import {useCallback, useState} from 'react'
-import { Link } from 'react-router-dom'
+import { Link, useLocation, useNavigate } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
+import { siblingPath } from '../seoMeta'
+import { useLocalePath } from '../locale'
 
 import './NavBar.css'
 
 const NavBar = () => {
   const [t, i18n] = useTranslation('global')
+  const to = useLocalePath()
+  const navigate = useNavigate()
+  const { pathname } = useLocation()
 
   const [menuOpen, setMenuOpen] = useState(false)
 
   const handleLng = useCallback((e) => {
     e.preventDefault();
-    i18n.changeLanguage(i18n.language === "en" ? 'gr' : 'en')
+    navigate(siblingPath(pathname))
     setMenuOpen(false);
-  }, [i18n])
+  }, [navigate, pathname])
 
   return (
     <nav>
       <div className={menuOpen ? "navOpen nav" : "nav"}>
-        <Link to="/" className="logo" onClick={() => setMenuOpen(false)}>
+        <Link to={to("/")} className="logo" onClick={() => setMenuOpen(false)}>
           {t("header.name")}
         </Link>
         <a
@@ -34,14 +39,14 @@ const NavBar = () => {
             {i18n.language === "en" ? "ΕΛΛΗΝΙΚΑ" : "ENGLISH"}
           </a>
           <Link
-            to="/about"
+            to={to("/about")}
             className="navItem"
             onClick={() => setMenuOpen(false)}
           >
             {t("header.about")}
           </Link>
           <Link
-            to="/contact"
+            to={to("/contact")}
             className="buttonNav"
             onClick={() => setMenuOpen(false)}
           >

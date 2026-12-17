@@ -2,7 +2,7 @@
     "header": {
         "name": "Tiffany Kyriakoulis",
         "overMain": "ONLINE SESSIONS IN ENGLISH OR GREEK",
-        "main": "Bi-lingual, bi-cultural Psychologist / Systemic Psychotherapist",
+        "main": "Bi-lingual, bi-cultural Psychologist / Systemic Psychotherapist in Voula",
         "headButton": "BOOK A SESSION",
         "about": "ABOUT ME",
         "getIn": "GET IN TOUCH",
@@ -32,24 +32,19 @@
         "infoTitle": "Contact Info",
         "iDoMyBest": "I do my best to respond within two business days.",
         "office": "My office",
-        "addr1": "Posidonos 21",
-        "addr2": "Saronida, GR 19013",
         "hours": "Hours",
         "hours1": "Monday-Friday",
         "hours2": "10am-6pm",
-        "address1": "Nikolaou Dede 34",
-        "address2": "Palea Fokea, Attica",
+        "address1": "Agamemnonos 12",
+        "address2": "Voula 16673",
         "visitOffice": "Visit the office",
-        "or": "or",
-        "anavyssos": "ANAVYSSOS",
-        "voula": "VOULA"
+        "or": "or"
     },
     "footer": {
         "name": "Tiffany Kyriakoulis",
         "credentials": "Psychologist / Systemic Psychotherapist",
         "email": "ynafette@hotmail.com",
         "phone": "00306978893314 (Viber & WhatsApp)",
-        "location": "Nikolaou Dede 34 Palea Fokea 19013",
         "secondLocation": "Agamemnonos 12 Voula 16673",
         "nearTransit": "Close to the 154 bus terminus from Elliniko metro station",
         "footNote": "© 2023 Your Business Name, LLC. All rights reserved."

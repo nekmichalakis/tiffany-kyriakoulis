@@ -1,6 +1,7 @@
 import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import { Fade } from "react-awesome-reveal";
+import { useLocalePath } from "../locale";
 
 import Tiffany1 from "../assets/Tiffany.jpg";
 import Tiffany12 from "../assets/Tiffany-12.jpg";
@@ -9,6 +10,7 @@ import "./Home.css";
 
 const Home = () => {
   const [t] = useTranslation("global");
+  const to = useLocalePath();
 
   return (
     <div className="mainContainer">
@@ -18,12 +20,12 @@ const Home = () => {
             <div className="overTitle">{t("header.overMain")}</div>
           </Fade>
           <Fade delay={300}>
-            <div className="title">{t("header.main")}</div>
+            <h1 className="title">{t("header.main")}</h1>
           </Fade>
           <Fade>
             <div className="buttonContainer">
               <Link
-                to="/contact"
+                to={to("/contact")}
                 className="button bookButton"
                 onClick={() => {
                   window.scroll({
@@ -77,7 +79,7 @@ const Home = () => {
             </Fade>
             <Fade delay={300}>
               <Link
-                to="/about"
+                to={to("/about")}
                 className="fourthButton"
                 onClick={() => {
                   window.scroll({
@@ -108,7 +110,7 @@ const Home = () => {
         </Fade>
         <Fade delay={300}>
           <Link
-            to="/contact"
+            to={to("/contact")}
             className="callButton"
             onClick={() => {
               window.scroll({

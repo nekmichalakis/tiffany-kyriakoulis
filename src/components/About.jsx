@@ -1,6 +1,7 @@
 import { useTranslation } from 'react-i18next'
 import { Link } from 'react-router-dom'
 import { Fade } from 'react-awesome-reveal'
+import { useLocalePath } from '../locale'
 
 import Tiffany11 from '../assets/Tiffany-11.jpg'
 
@@ -8,6 +9,7 @@ import './About.css'
 
 const About = () => {
   const [t] = useTranslation('global')
+  const to = useLocalePath()
 
   return (
     <>
@@ -17,7 +19,7 @@ const About = () => {
             <Fade delay={300}>
               <h3>{t("about.story4")}</h3>
               <Link
-                to="/contact"
+                to={to("/contact")}
                 className="aboutButton"
                 onClick={() => {
                   window.scroll({
